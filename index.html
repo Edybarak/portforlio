@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kennedy Baraka | Portfolio</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Smooth scrolling for navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f111a;
+            color: white;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8; 
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #0f111a;
+            position: fixed;
+            width: 84%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 28px; 
+            font-weight: bold;
+            color: #ff6b35;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            background: #1a1d29;
+            padding: 10px 25px;
+            border-radius: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            font-size: 1.1rem; 
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff6b35;
+        }
+
+        /* Section Font Sizes */
+        section {
+            padding: 140px 8%;
+            min-height: 60vh;
+        }
+
+        section h2 {
+            font-size: 3.2rem; /* Large Section Titles */
+            color: #ff6b35;
+            margin-bottom: 30px;
+        }
+
+        section p {
+            font-size: 1.4rem; /* Large, readable body text */
+            max-width: 850px;
+            color: #cbd5e0;
+        }
+
+        /* Hero Section Styling */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 200px;
+        }
+
+        .hero-text h1 {
+            font-size: 4.8rem; /* Bold introduction */
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero-text span {
+            color: #ff6b35;
+        }
+
+        .btn {
+            background: #ff6b35;
+            color: white;
+            padding: 16px 38px;
+            text-decoration: none;
+            border-radius: 35px;
+            display: inline-block;
+            margin-top: 25px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: 2px solid #ff6b35;
+            transition: 0.3s;
+        }
+
+        .btn-outline {
+            background: transparent;
+            margin-left: 15px;
+        }
+
+        .btn:hover {
+            background: #e55a2b;
+            transform: translateY(-3px);
+        }
+
+        /* Profile Image */
+        .hero-img img {
+            width: 420px; 
+            border-radius: 30px;
+            border: 8px solid #1a1d29;
+        }
+
+        /* Project Card */
+        .project-card {
+            background: #1a1d29;
+            padding: 40px;
+            border-radius: 25px;
+            border-left: 6px solid #ff6b35;
+            margin-top: 20px;
+        }
+
+        .project-card h3 {
+            font-size: 2rem;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Baraka</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p style="color: #ff6b35; font-weight: bold; font-size: 1.6rem;">HELLO!</p>
+            <h1>I Am <span>Kennedy Baraka</span></h1>
+            <p>
+                I'm an IT student based in Kenya, specializing in web development 
+                and building digital tools like the <strong>Kibanda Ledger</strong> to help small businesses thrive.
+            </p>
+            <div class="hero-btns">
+                <a href="#portfolio" class="btn">View Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="images/myphoto.jpg" alt="Kennedy Baraka">
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am an IT student dedicated to solving real-world problems through code. 
+            My work focuses on creating user-friendly interfaces and robust backend systems 
+            that empower entrepreneurs and small-scale vendors in my community.
+        </p>
+    </section>
+
+    <section id="portfolio">
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <h3>Kibanda Ledger</h3>
+            <p>
+                A web-based sales and debt tracking application built with Python Flask. 
+                It helps small-scale vendors in Kenya digitize their records, track customer debts, 
+                and monitor daily profits efficiently.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p>Looking for a developer to help bring your digital idea to life? Let's talk!</p>
+        <p style="font-weight: bold; font-size: 1.6rem; color: #ff6b35;">Email: kaburukennedy30@.com</p>
+    </section>
+
+</body>
+</html>
